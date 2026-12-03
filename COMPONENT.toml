@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-timezone-manager"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-timezone-manager"
+description = "SigmaOS sigmaos-timezone-manager component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
