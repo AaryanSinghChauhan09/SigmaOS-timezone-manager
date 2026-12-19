@@ -1,6 +1,6 @@
 ---
 name: sigmaos-timezone-manager-maintenance
-description: Maintain SigmaOS-timezone-manager (sigmaos): SigmaOS sigmaos-timezone-manager component
+description: "Maintain SigmaOS-timezone-manager (sigmaos): SigmaOS sigmaos-timezone-manager component"
 ---
 
 # SigmaOS-timezone-manager Maintenance & Parity Skill
