@@ -1,6 +1,6 @@
 # SigmaOS-timezone-manager
 
-SigmaOS sigmaos-timezone-manager component
+Real system-timezone management: validates zone names against a.
 
 ## Overview
 
