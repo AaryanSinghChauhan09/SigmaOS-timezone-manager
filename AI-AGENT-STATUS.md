@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-timezone-manager
 - **Description:** Real system-timezone management: validates zone names against a
-- **Implementation:** Rust crate — 3 source file(s), ~398 LOC
+- **Implementation:** Rust — 3 source file(s), ~398 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
