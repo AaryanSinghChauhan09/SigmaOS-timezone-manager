@@ -3,7 +3,7 @@ name = "sigmaos_timezone_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: timezone-manager"
+description = "Real system-timezone management: validates zone names against a"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
