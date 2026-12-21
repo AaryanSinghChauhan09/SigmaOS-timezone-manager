@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS sigmaos-timezone-manager component
+- **Description:** Real system-timezone management: validates zone names against a
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-timezone-manager` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
