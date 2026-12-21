@@ -10,3 +10,6 @@ description = "Real system-timezone management: validates zone names against a"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
