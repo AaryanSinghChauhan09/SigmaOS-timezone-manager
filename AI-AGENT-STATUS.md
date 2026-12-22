@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-timezone-manager
 - **Description:** System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone layout
-- **Implementation:** Rust — 3 source file(s), ~398 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 3 source file(s), ~398 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync component description from manifest across doc surfaces (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
