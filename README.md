@@ -1,19 +1,39 @@
 # SigmaOS-timezone-manager
 
-SigmaOS component: **timezone-manager**.
+> System timezone management for SigmaOS
 
-## Overview
-Timezone manager for SigmaOS.
+Validates zone names against the zoneinfo database and applies the
+Debian `/etc/localtime` + `/etc/timezone` layout — the SigmaOS equivalent
+of `timedatectl set-timezone` / `dpkg-reconfigure tzdata`.
 
-## Commands
+## Details
 
-`sigmaos-timezone-manager` — Timezone manager.
+- **Kind:** binary (`sigmaos_timezone_manager`, module `zoneinfo`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
-- add/list/set/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-timezone-manager <list|set|current|zones|add|unset> [zone] [path]
+sigmaos-timezone-manager --root DIR --zoneinfo DIR --etc DIR
+sigmaos-timezone-manager --help
+```
+
+`--root`/`--zoneinfo`/`--etc` allow testing against a scratch filesystem
+layout without touching the live system.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-locale-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager)
+- [SigmaOS-system-etc](https://github.com/AaryanSinghChauhan09/SigmaOS-system-etc)
