@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-timezone-manager
-- **Description:** Real system-timezone management: validates zone names against a
+- **Description:** System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone layout
 - **Implementation:** Rust — 3 source file(s), ~398 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
