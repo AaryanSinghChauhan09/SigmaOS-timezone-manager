@@ -6,7 +6,7 @@ SigmaOS sigmaos-timezone-manager component
 
 SigmaOS-timezone-manager is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-timezone-manager`
 
 **Depends on:** (none)
 
