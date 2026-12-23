@@ -36,4 +36,4 @@ layout without touching the live system.
 ## See Also
 
 - [SigmaOS-locale-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager)
-- [SigmaOS-system-etc](https://github.com/AaryanSinghChauhan09/SigmaOS-system-etc)
+- [SigmaOS-sysctl](https://github.com/AaryanSinghChauhan09/SigmaOS-sysctl)
