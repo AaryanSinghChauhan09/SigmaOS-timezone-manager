@@ -33,6 +33,11 @@ sigmaos-timezone-manager --help
 `--root`/`--zoneinfo`/`--etc` allow testing against a scratch filesystem
 layout without touching the live system.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-locale-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager)
