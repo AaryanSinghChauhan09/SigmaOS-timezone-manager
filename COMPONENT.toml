@@ -16,4 +16,4 @@ provides = ["sigmaos-timezone-manager"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
